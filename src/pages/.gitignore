@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Build files
+dist/
+build/
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.sqlite3

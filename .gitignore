@@ -1,0 +1,15 @@
+﻿node_modules/
+backend/.env
+backend/pro1/.env
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+*.py[cod]
+staticfiles/
+media/
+dist/
+build/
+.vscode/
+.idea/
