@@ -15,3 +15,5 @@ build/
 .idea/
 
 *.sqlite3
+
+backend/backend/.env
